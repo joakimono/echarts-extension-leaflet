@@ -50,6 +50,6 @@
   "devDependencies": {
     "clean-webpack-plugin": "^4.0.0",
     "webpack": "^5.112.1",
-    "webpack-cli": "^7.2.3"
+    "webpack-cli": "^8.0.0"
   }
 }
